@@ -667,3 +667,16 @@
   - 离线版零外部脚本引用、双 WOFF2 base64 内联
 - 连续第八版未修的红线缺口：`README.md` 标题仍 “v3.1”；`evidence_checklist.md` 仍 43,584 B、v1.21 口径；`docs/ACCEPTANCE_TEST_REPORT.md` 仍缺失；投稿包仍不附 checklist
 - 截图索引：v3.9 的 5 张截图已提取至 `docs/SCREENSHOTS/v3.9-*.png`
+
+## 2026-12-25 · v3.9 发布落地与 GitHub Pages 部署
+
+- 发布包：`WBreeze-v3.9-GitHub-And-TRAE-Publish-Kit.zip`（13 项）
+- Step 1 同步：`.gitignore`、`LICENSE`、`README.md`（标题升级为 v3.9）、`.github/workflows/deploy-pages.yml` 与 5 张 `docs/assets/v3.9-*.png` 覆盖入仓；`.gitignore` 追加忽略 `v39_kit/`、`v129_kit/`、`Clean-Source-Repo/`、`WBreeze-export/`、`*.zip`、`docs/offline_archive/`、vite 时间戳临时文件
+- Step 2 脱敏：`docs/DEV_LOG.md` 1 处本机绝对路径改为脱敏描述；`docs/S4.5-视觉急诊与硬笔质感修复报告.md` 2 处 `computer:///` 本机链接改为相对路径；`src/`、`scripts/`、`tests/` 零本机路径
+- Step 3 门禁复核：
+  - Vitest **29 文件 / 271 用例全通过**
+  - `npm run build`：零报错零警告，JS 466.62 kB
+  - `npm run build:single`：**1,414.4 KB（1.39 MB）≤ 1.6 MB**，主字库 **518 KB ≤ 600 KB**，变体库 156 KB
+  - 构建产物已自动同步至 `docs/competition_evidence/写清风-WBreeze-v3.9-离线体验版.html`
+- Step 4 推送：`git init -b main`，首提交 `3769cbe`（279 文件 / 41.7 MB，零原图、零权重、零历史归档）推送至 `https://github.com/Earthling-w/wbreeze`（Public）
+- Step 5 部署：首轮 Actions 在第 7 步 `Setup Pages` 失败（Pages 未启用）；用户于仓库 Settings → Pages 将 Source 设为 GitHub Actions 后，推送本次发布记录提交触发重跑

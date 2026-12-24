@@ -1,0 +1,305 @@
+{
+  "version": "v1.12",
+  "generatedAt": "2026-12-08T12:10:09.862Z",
+  "overall": "notice",
+  "overallLabel": "提示",
+  "frameHistory": [
+    15.4,
+    10.4
+  ],
+  "p50FrameMs": 15.4,
+  "p95FrameMs": 15.4,
+  "testSummary": {
+    "benchmarkTexts": [
+      "A 纯英文",
+      "B 纯中文",
+      "C 中英混合"
+    ],
+    "inspectorActive": false,
+    "lastHeal": null
+  },
+  "systems": [
+    {
+      "id": "s1",
+      "label": "S1 稿纸与禁写区",
+      "status": "healthy",
+      "statusLabel": "健康",
+      "metrics": {
+        "paperType": "lined",
+        "size": "1200 × 848",
+        "zoneCount": 2,
+        "background": "0 B",
+        "zoneIntrusion": 0
+      },
+      "probes": [
+        {
+          "label": "禁写区侵入",
+          "value": "0 px²",
+          "target": "= 0",
+          "status": "healthy",
+          "statusLabel": "健康"
+        },
+        {
+          "label": "底图内存",
+          "value": "0 B",
+          "target": "≤ 80 MB",
+          "status": "healthy",
+          "statusLabel": "健康"
+        },
+        {
+          "label": "禁写区数量",
+          "value": 2,
+          "target": "≥ 1",
+          "status": "healthy",
+          "statusLabel": "健康"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "s2",
+      "label": "S2 样本与学习对齐",
+      "status": "healthy",
+      "statusLabel": "健康",
+      "metrics": {
+        "pages": 4,
+        "rawComponents": 141,
+        "mergedComponents": 88,
+        "alignmentRate": 100,
+        "learnedChars": 41,
+        "cjkChars": 41,
+        "latinDigitChars": 0,
+        "punctuationChars": 0,
+        "variants": 88,
+        "lowQualityRatio": 0
+      },
+      "probes": [
+        {
+          "label": "样本页数",
+          "value": 4,
+          "target": "≥ 1",
+          "status": "healthy",
+          "statusLabel": "健康"
+        },
+        {
+          "label": "文本对齐率",
+          "value": "100%",
+          "target": "≥ 90%",
+          "status": "healthy",
+          "statusLabel": "健康"
+        },
+        {
+          "label": "低质杂点",
+          "value": "0%",
+          "target": "≤ 20%",
+          "status": "healthy",
+          "statusLabel": "健康"
+        },
+        {
+          "label": "全字符覆盖",
+          "value": "中 41 · 英/数 0 · 标点 0",
+          "target": "≥ 1 类",
+          "status": "healthy",
+          "statusLabel": "健康"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "s3",
+      "label": "S3 渲染与 LRU 性能",
+      "status": "notice",
+      "statusLabel": "提示",
+      "metrics": {
+        "warpFit": 3,
+        "cacheEntries": 45,
+        "cacheLimit": 1024,
+        "cacheHitRate": 13.5,
+        "avgColdMs": 3.281,
+        "avgHitMs": 0.071,
+        "speedup": 46.2,
+        "ttfpMs": 0.1,
+        "settleMs": 10.4,
+        "p50FrameMs": 15.4,
+        "p95FrameMs": 15.4,
+        "lastFrameMs": 10.4
+      },
+      "probes": [
+        {
+          "label": "缓存命中率",
+          "value": "13.5%",
+          "target": "≥ 35%",
+          "status": "notice",
+          "statusLabel": "提示"
+        },
+        {
+          "label": "冷启动单字",
+          "value": "3.281 ms",
+          "target": "≤ 2.5 ms",
+          "status": "notice",
+          "statusLabel": "提示"
+        },
+        {
+          "label": "命中单字",
+          "value": "0.071 ms",
+          "target": "≤ 0.12 ms",
+          "status": "healthy",
+          "statusLabel": "健康"
+        },
+        {
+          "label": "TTFP",
+          "value": "0.1 ms",
+          "target": "≤ 16.7 ms",
+          "status": "healthy",
+          "statusLabel": "健康"
+        },
+        {
+          "label": "热重绘帧耗",
+          "value": "10.4 ms",
+          "target": "≤ 16.7 ms",
+          "status": "healthy",
+          "statusLabel": "健康"
+        }
+      ],
+      "issues": [
+        {
+          "status": "notice",
+          "title": "字形缓存命中率偏低",
+          "detail": "13.5% 低于建议 35%",
+          "suggestion": "避免频繁改变墨色与笔刷参数"
+        },
+        {
+          "status": "notice",
+          "title": "未见字冷启动偏慢",
+          "detail": "3.281 ms 高于目标 2.5 ms",
+          "suggestion": "执行「清空并预热 LRU 缓存」"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "label": "S4 排版与交互",
+      "status": "healthy",
+      "statusLabel": "健康",
+      "metrics": {
+        "pages": 2,
+        "glyphs": 358,
+        "composition": {
+          "cjk": 329,
+          "latin": 0,
+          "digit": 0
+        },
+        "realGlyphHitRate": 14.2,
+        "first10Neatness": 0.69,
+        "first10Aesthetic": 0.642,
+        "floating": 0,
+        "historyDepth": 0,
+        "pageGlyphCounts": [
+          289,
+          69
+        ]
+      },
+      "probes": [
+        {
+          "label": "真迹命中率",
+          "value": "14.2%",
+          "target": "≥ 1%",
+          "status": "healthy",
+          "statusLabel": "健康"
+        },
+        {
+          "label": "前 10 字整齐度",
+          "value": "0.69",
+          "target": "≥ 0.45",
+          "status": "healthy",
+          "statusLabel": "健康"
+        },
+        {
+          "label": "页数与字数",
+          "value": "2 页 / 358 字",
+          "target": "≥ 1 页",
+          "status": "healthy",
+          "statusLabel": "健康"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "s5",
+      "label": "盲水印与本地存储",
+      "status": "healthy",
+      "statusLabel": "健康",
+      "metrics": {
+        "used": "96.4 KB",
+        "quota": "5.00 MB",
+        "storageRatio": 1.9,
+        "loopback": "通过"
+      },
+      "probes": [
+        {
+          "label": "存储占用",
+          "value": "1.9%",
+          "target": "≤ 80%",
+          "status": "healthy",
+          "statusLabel": "健康"
+        },
+        {
+          "label": "盲水印回环",
+          "value": "通过",
+          "target": "= 通过",
+          "status": "healthy",
+          "statusLabel": "健康"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "s6",
+      "label": "留存档案格式",
+      "status": "healthy",
+      "statusLabel": "健康",
+      "metrics": {
+        "appVersion": "v1.12",
+        "formats": ".wbpaper:OK · .hwfont:OK · .wbproj:OK"
+      },
+      "probes": [
+        {
+          "label": "版本印记",
+          "value": "v1.12",
+          "target": "= v1.12",
+          "status": "healthy",
+          "statusLabel": "健康"
+        },
+        {
+          "label": "三类档案",
+          "value": "全部就绪",
+          "target": "全部就绪",
+          "status": "healthy",
+          "statusLabel": "健康"
+        }
+      ],
+      "issues": []
+    }
+  ],
+  "issues": [
+    {
+      "system": "s3",
+      "systemLabel": "S3 渲染与 LRU 性能",
+      "status": "notice",
+      "title": "字形缓存命中率偏低",
+      "detail": "13.5% 低于建议 35%",
+      "suggestion": "避免频繁改变墨色与笔刷参数"
+    },
+    {
+      "system": "s3",
+      "systemLabel": "S3 渲染与 LRU 性能",
+      "status": "notice",
+      "title": "未见字冷启动偏慢",
+      "detail": "3.281 ms 高于目标 2.5 ms",
+      "suggestion": "执行「清空并预热 LRU 缓存」"
+    }
+  ],
+  "inspectedGlyph": null,
+  "healLog": [],
+  "capturedAt": "2026-12-08T12:10:10.595Z"
+}

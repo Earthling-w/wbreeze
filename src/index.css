@@ -1,0 +1,496 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================================
+   写清风 · WBreeze — 米白液态玻璃视觉系统
+   Warm Ivory Liquid Glassmorphism
+   ============================================================ */
+
+:root {
+  --ivory: #F4F1EA;
+  --paper: #FCFBF7;
+  --ink: #1F1D1A;
+  --ink-soft: #7A746B;
+  --seal: #B83B32;
+  --hairline: rgba(31, 29, 26, 0.07);
+  --header-h: 52px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: #F4F1EA;
+  color: var(--ink);
+  font-family: 'Inter', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
+  font-size: 14px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: rgba(31, 29, 26, 0.14);
+  color: #1F1D1A;
+}
+
+.font-display {
+  font-family: 'Kaiti SC', 'KaiTi', 'STKaiti', 'Songti SC', 'SimSun', serif;
+}
+
+/* ---------- 底层环境：纯净米白 ---------- */
+
+.ambient-field {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  background: #F4F1EA;
+}
+
+/* 极微弱宣纸纤维：消除纯色网页的塑料感 */
+.ambient-field::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  opacity: 0.025;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='f'><feTurbulence type='fractalNoise' baseFrequency='0.86' numOctaves='3' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='220' height='220' filter='url(%23f)'/></svg>");
+}
+
+/* 所有数值读数等宽对齐，拖动滑块时不抖动 */
+.font-mono,
+.numeric,
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: 'tnum' 1;
+}
+
+/* 150ms 细腻交互反馈 */
+button,
+a,
+[role='button'],
+input[type='range'] {
+  transition:
+    color 150ms ease,
+    background-color 150ms ease,
+    border-color 150ms ease,
+    opacity 150ms ease,
+    box-shadow 150ms ease,
+    transform 150ms ease;
+}
+
+/* ---------- 宣纸纤维颗粒与光学亮边 ---------- */
+
+.paper-grain::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.32;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='g'><feTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='180' height='180' filter='url(%23g)' opacity='0.16'/></svg>");
+}
+
+/* ---------- 磨砂液态玻璃面板 ---------- */
+
+.glass-panel {
+  position: relative;
+  background: rgba(255, 255, 255, 0.72);
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(31, 29, 26, 0.07);
+  box-shadow: 0 6px 24px rgba(31, 29, 26, 0.04);
+  border-radius: 20px;
+}
+
+.glass-panel--tight {
+  border-radius: 16px;
+  box-shadow: 0 6px 24px rgba(31, 29, 26, 0.04);
+}
+
+.glass-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.52);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(31, 29, 26, 0.07);
+  box-shadow: none;
+  color: var(--ink);
+  transition:
+    background 0.24s ease,
+    color 0.24s ease;
+}
+
+.glass-pill:hover {
+  background: rgba(255, 255, 255, 0.86);
+  color: var(--ink);
+}
+
+.glass-inset {
+  background: rgba(255, 255, 255, 0.38);
+  border: 1px solid rgba(31, 29, 26, 0.06);
+  box-shadow: none;
+  border-radius: 12px;
+}
+
+/* 主按钮：沉稳松烟黑 */
+.btn-ink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 9px 18px;
+  border-radius: 9999px;
+  color: #FFFFFF;
+  background: #1F1D1A;
+  border: 1px solid #1F1D1A;
+  box-shadow: 0 6px 16px rgba(31, 29, 26, 0.12);
+  transition:
+    background 0.24s ease,
+    border-color 0.24s ease;
+}
+
+.btn-ink:hover {
+  background: #33302C;
+  border-color: #33302C;
+}
+
+.btn-ink:active {
+  background: #45413B;
+  border-color: #45413B;
+}
+
+/* ---------- 自定义滑块 ---------- */
+
+.wb-range {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 3px;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, rgba(31, 29, 26, 0.42), rgba(31, 29, 26, 0.1));
+  outline: none;
+  cursor: pointer;
+}
+
+.wb-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 13px;
+  height: 13px;
+  border-radius: 9999px;
+  background: #FFFFFF;
+  border: 1px solid rgba(31, 29, 26, 0.14);
+  box-shadow: 0 2px 5px rgba(31, 29, 26, 0.14);
+}
+
+.wb-range::-webkit-slider-thumb:hover {
+  box-shadow: 0 2px 7px rgba(31, 29, 26, 0.2);
+}
+
+.wb-range::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  border-radius: 9999px;
+  background: #FFFFFF;
+  border: 1px solid rgba(31, 29, 26, 0.14);
+  box-shadow: 0 2px 5px rgba(31, 29, 26, 0.14);
+}
+
+.wb-range::-moz-range-track {
+  height: 3px;
+  border-radius: 9999px;
+  background: rgba(31, 29, 26, 0.14);
+}
+
+/* ---------- 玻璃实体旋钮 ---------- */
+
+.glass-knob {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 84px;
+  height: 84px;
+  border-radius: 9999px;
+  background: radial-gradient(circle at 34% 26%, #FFFFFF, #F8F6F1 54%, #E9E5DC);
+  border: 1px solid rgba(31, 29, 26, 0.07);
+  box-shadow:
+    inset 0 1px 2px rgba(255, 255, 255, 0.9),
+    inset 0 -6px 10px rgba(31, 29, 26, 0.05),
+    0 8px 20px rgba(31, 29, 26, 0.08);
+}
+
+.glass-knob__core {
+  position: absolute;
+  inset: 12px;
+  border-radius: 9999px;
+  background: radial-gradient(circle at 36% 30%, #FFFFFF, #F6F3EC 58%, #E6E1D7);
+  box-shadow:
+    inset 0 1px 2px rgba(255, 255, 255, 0.9),
+    inset 0 -3px 8px rgba(31, 29, 26, 0.05);
+}
+
+.knob-pointer {
+  position: absolute;
+  left: 50%;
+  top: 6px;
+  width: 2px;
+  height: 14px;
+  border-radius: 9999px;
+  background: linear-gradient(180deg, #1F1D1A, rgba(31, 29, 26, 0.2));
+  transform-origin: 50% 36px;
+}
+
+/* ---------- 稿纸质感与凹托 ---------- */
+
+.paper-tray {
+  background: #F1EDE5;
+  border: 1px solid rgba(31, 29, 26, 0.05);
+  box-shadow:
+    inset 0 1px 3px rgba(31, 29, 26, 0.05),
+    inset 0 -1px 1px rgba(255, 255, 255, 0.55);
+}
+
+.paper-sheet {
+  background-color: #FCFBF7;
+  background-image:
+    linear-gradient(to right, rgba(31, 29, 26, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(31, 29, 26, 0.045) 1px, transparent 1px);
+  background-size: 28px 28px;
+  box-shadow:
+    0 12px 32px rgba(31, 29, 26, 0.08),
+    0 2px 6px rgba(31, 29, 26, 0.04);
+}
+
+.paper-sheet--plain {
+  background-image: none;
+}
+
+/* ---------- 动效关键帧 ---------- */
+
+@keyframes wbFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes wbRevealClip {
+  from {
+    clip-path: inset(0 100% 0 0);
+    opacity: 0.4;
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+    opacity: 1;
+  }
+}
+
+@keyframes wbFadeSoft {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes wbSealDrop {
+  0% {
+    opacity: 0;
+    transform: translateY(-18px) scale(1.28) rotate(-6deg);
+  }
+  55% {
+    opacity: 1;
+    transform: translateY(3px) scale(0.94) rotate(-1deg);
+  }
+  78% {
+    transform: translateY(-2px) scale(1.03) rotate(0.4deg);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1) rotate(0deg);
+  }
+}
+
+@keyframes wbPulseDot {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(31, 29, 26, 0.22);
+  }
+  50% {
+    box-shadow: 0 0 0 4px rgba(31, 29, 26, 0.04);
+  }
+}
+
+.wb-fade-up {
+  animation: wbFadeUp 0.72s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.page-enter {
+  animation: pageEnter 180ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes pageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.workspace-reveal {
+  animation: workspaceReveal 400ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes workspaceReveal {
+  from {
+    opacity: 0.58;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.splash-title {
+  animation: wbRevealClip 1s cubic-bezier(0.22, 1, 0.36, 1) 0.65s both;
+}
+
+.splash-subtitle {
+  animation: wbFadeSoft 0.7s ease-out 1.1s both;
+}
+
+.splash-seal {
+  animation: wbSealDrop 0.4s cubic-bezier(0.22, 1.2, 0.36, 1) 1.45s both;
+}
+
+.splash-actions {
+  animation: wbFadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) 1.25s both;
+}
+
+.splash-leaving {
+  opacity: 0;
+  transition: opacity 0.55s ease;
+  pointer-events: none;
+}
+
+/* ---------- 滚动条 ---------- */
+
+.scroll-soft {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(31, 29, 26, 0.18) transparent;
+}
+
+.scroll-soft::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+.scroll-soft::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.scroll-soft::-webkit-scrollbar-thumb {
+  background: rgba(31, 29, 26, 0.16);
+  border-radius: 9999px;
+}
+
+.scroll-soft::-webkit-scrollbar-thumb:hover {
+  background: rgba(31, 29, 26, 0.28);
+}
+
+/* ---------- 辅助 ---------- */
+
+.hairline {
+  border-color: rgba(38, 35, 32, 0.08);
+}
+
+.eyebrow {
+  font-size: 10px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+.focus-ring:focus-visible {
+  outline: 2px solid rgba(31, 29, 26, 0.4);
+  outline-offset: 2px;
+  box-shadow: none;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+[role='button']:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid rgba(31, 29, 26, 0.4);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wb-fade-up,
+  .page-enter,
+  .splash-title,
+  .splash-subtitle,
+  .splash-seal,
+  .splash-actions {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0ms !important;
+  }
+}
+
+/* v1.20 纯净 A4 打印：隐藏所有操作层，仅留手稿画布。 */
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 0;
+  }
+  html,
+  body {
+    background: #ffffff !important;
+  }
+  header,
+  nav,
+  aside,
+  [role='dialog'],
+  .no-print,
+  button {
+    display: none !important;
+  }
+  canvas {
+    max-width: 100% !important;
+    height: auto !important;
+    box-shadow: none !important;
+  }
+}

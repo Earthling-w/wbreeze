@@ -1,0 +1,7 @@
+{
+  "_comment": "每位书写者的摆正策略：mode=auto/force/off，steps=1 顺时针 / 3 逆时针，threshold 为 auto 模式的置信度下限。策略由人工目视预览确认后固定。",
+  "1": { "mode": "force", "steps": 3, "threshold": 0.25, "note": "整本 90° 竖写，逐页强制逆时针摆正（155745 预览确认）" },
+  "2": { "mode": "off", "steps": 1, "threshold": 0.25, "note": "常规横排，一律不转" },
+  "3": { "mode": "auto", "steps": 3, "threshold": 0.25, "note": "少数页旋转，逆时针（161012/162405 预览确认）" },
+  "4": { "mode": "auto", "steps": 3, "threshold": 0.25, "note": "旋转页需逆时针，163615 预览已确认" }
+}

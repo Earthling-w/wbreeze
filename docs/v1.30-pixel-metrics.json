@@ -1,0 +1,56 @@
+{
+  "lineStep": 68,
+  "ruleStep": 68,
+  "ruleInset": 48,
+  "alignedLines": true,
+  "inkGapMeanPx": 1.75,
+  "inkGapStdPx": 0.62,
+  "cjkCount": 61,
+  "inkHeightPx": 43.3,
+  "inkHeightRatio": 0.637,
+  "punct": {
+    "。": {
+      "diameterPx": 9,
+      "ink": 31
+    },
+    "，": {
+      "diameterPx": 7,
+      "ink": 10
+    },
+    "；": {
+      "diameterPx": 16,
+      "ink": 22
+    }
+  },
+  "badGlyphs": [],
+  "badGlyphCount": 0,
+  "latinStrokePx": [],
+  "latinStrokeMeanPx": 0,
+  "fonts": [
+    {
+      "family": "WBreeze-W4-Personal",
+      "status": "loaded"
+    },
+    {
+      "family": "WBreeze-W4-Variants",
+      "status": "loaded"
+    }
+  ],
+  "canvas": {
+    "width": 1200,
+    "height": 848,
+    "ratio": 1
+  },
+  "realGlyphHitRate": 0,
+  "writer": "w4",
+  "latinAlign": {
+    "mean": 1.9,
+    "std": 0,
+    "count": 37
+  },
+  "punctAlign": {
+    "mean": 2.76,
+    "std": 3.64,
+    "count": 8
+  }
+}

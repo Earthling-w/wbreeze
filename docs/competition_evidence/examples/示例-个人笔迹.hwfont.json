@@ -1,0 +1,73 @@
+{
+  "format": "WBREEZE-HWFONT-V1",
+  "version": "1.2.1",
+  "exportedAt": "2026-12-08T00:00:00.000Z",
+  "watermark": "WBREEZE-LOCAL-V1",
+  "genes": {
+    "slantDeg": 4.2,
+    "strokeWidth": 3.1,
+    "sizeVariance": 11.2,
+    "densityRatio": 0.27,
+    "ligatureTendency": 0.31,
+    "uniqueGlyphs": 96,
+    "validGlyphs": 640
+  },
+  "tier": "medium",
+  "granularity": [
+    {
+      "id": "stroke",
+      "label": "细节单笔画",
+      "ready": 640,
+      "total": 3500
+    },
+    {
+      "id": "component",
+      "label": "部分连笔部件",
+      "ready": 86,
+      "total": 3500
+    },
+    {
+      "id": "character",
+      "label": "整字 PCA 流形",
+      "ready": 58,
+      "total": 3500
+    },
+    {
+      "id": "block",
+      "label": "高频字块",
+      "ready": 0,
+      "total": 1800
+    }
+  ],
+  "wordbank": {
+    "script": "simplified",
+    "domain": "general",
+    "level": "level-1"
+  },
+  "quota": {
+    "tier": "balanced",
+    "variants": 28605,
+    "megabytes": 2.92,
+    "cpuMs": 0.78
+  },
+  "brushParams": {
+    "pressure": 0.72,
+    "tilt": 0.5,
+    "speed": 0.62,
+    "inkLoad": 0.78,
+    "springBack": 0.44
+  },
+  "humanParams": {
+    "jitter": 0.35,
+    "pause": 0.42,
+    "fatigue": 0.28,
+    "slant": 0.18,
+    "spacing": 0.36
+  },
+  "sampleSummary": {
+    "pageCount": 12,
+    "coverage": 0.66,
+    "uniqueGlyphs": 96
+  },
+  "appVersion": "v1.21"
+}

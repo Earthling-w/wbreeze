@@ -1,0 +1,106 @@
+{
+  "format": "WBREEZE-PROJ-V1",
+  "version": "1.2.1",
+  "exportedAt": "2026-12-08T02:30:00.000Z",
+  "watermark": "WBREEZE-LOCAL-V1",
+  "paper": {
+    "paperTemplate": {
+      "templateId": "a4-landscape",
+      "type": "report",
+      "typeLabel": "实验报告单",
+      "label": "A4 横向",
+      "width": 297,
+      "height": 210,
+      "grid": 20,
+      "lineSpacing": 34,
+      "marginX": 78,
+      "rotation": 0,
+      "crop": 0,
+      "enhanced": false,
+      "photoDataUrl": "",
+      "detectedLineCount": 0,
+      "perspectiveCorners": [],
+      "calibrated": true
+    },
+    "forbiddenZones": [
+      {
+        "id": "zone-report-header",
+        "label": "报告单表头",
+        "x": 0,
+        "y": 0,
+        "width": 1200,
+        "height": 199,
+        "source": "auto"
+      },
+      {
+        "id": "zone-report-score",
+        "label": "批阅得分框",
+        "x": 912,
+        "y": 0,
+        "width": 288,
+        "height": 101,
+        "source": "auto"
+      },
+      {
+        "id": "zone-report-footer",
+        "label": "页脚",
+        "x": 0,
+        "y": 797,
+        "width": 1200,
+        "height": 51,
+        "source": "auto"
+      }
+    ]
+  },
+  "brush": {
+    "brushParams": {
+      "pressure": 0.72,
+      "tilt": 0.5,
+      "speed": 0.62,
+      "inkLoad": 0.78,
+      "springBack": 0.44
+    },
+    "humanParams": {
+      "jitter": 0.35,
+      "pause": 0.42,
+      "fatigue": 0.28,
+      "slant": 0.18,
+      "spacing": 0.36
+    }
+  },
+  "text": "落笔，见自己。\n一行清风的字，从一个真实的笔锋开始。\n纸上有风，字里有我。",
+  "pageIndex": 0,
+  "transforms": {
+    "g-0-0": {
+      "dx": 2,
+      "dy": -3,
+      "angle": 3,
+      "scaleX": 1.02,
+      "scaleY": 0.98
+    }
+  },
+  "floating": [
+    {
+      "id": "g-0-1",
+      "char": "笔",
+      "sourceIndex": 1,
+      "pageIndex": 0,
+      "x": 186,
+      "y": 248,
+      "width": 40,
+      "height": 40,
+      "fontSize": 40,
+      "rotation": 6,
+      "variant": 1,
+      "neatness": 0.82,
+      "aesthetic": 0.78
+    }
+  ],
+  "variants": {
+    "g-0-2": 2
+  },
+  "strikes": [
+    "g-0-3"
+  ],
+  "appVersion": "v1.21"
+}

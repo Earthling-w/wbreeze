@@ -1,0 +1,431 @@
+{
+  "generatedAt": "2026-12-08T15:26:45.961Z",
+  "version": "v1.15",
+  "overall": "healthy",
+  "overallLabel": "健康",
+  "frameHistory": [
+    2.1,
+    2,
+    2.2,
+    2.1,
+    1.9,
+    2.2,
+    2,
+    2.1,
+    2.1,
+    2,
+    2.2,
+    2.1,
+    2,
+    2.1,
+    2.2,
+    2.1
+  ],
+  "p50FrameMs": 2.1,
+  "p95FrameMs": 2.2,
+  "qualityScore": 96,
+  "qualityAudit": {
+    "inkConsistency": 93.2,
+    "heightConsistency": 94.6,
+    "lineCompleteness": 100,
+    "reviewLines": [],
+    "coverage": {
+      "cjk": 200,
+      "latinDigit": 28,
+      "punctuation": 12
+    },
+    "coverageScore": 100
+  },
+  "vectorAudit": {
+    "overlapRate": 0,
+    "overlapArea": 0,
+    "vectorCoverage": 100,
+    "prunedFragments": 12,
+    "maxWarp": 0.055,
+    "inkCoverage": 0.22,
+    "stitchFixes": 11,
+    "stitchRate": 100,
+    "strokeOrderScore": 100,
+    "fullPageFrameMs": 2.1
+  },
+  "testSummary": null,
+  "systems": [
+    {
+      "id": "s1",
+      "label": "S1 稿纸与禁写区",
+      "status": "healthy",
+      "statusLabel": "健康",
+      "metrics": {
+        "paperType": "lined",
+        "size": "1200 × 848",
+        "zoneCount": 3,
+        "background": "1.0 KB",
+        "zoneIntrusion": 0
+      },
+      "probes": [
+        {
+          "label": "禁写区侵入",
+          "value": "0 px²",
+          "target": "= 0",
+          "status": "healthy",
+          "statusLabel": "健康"
+        },
+        {
+          "label": "底图内存",
+          "value": "1.0 KB",
+          "target": "≤ 80 MB",
+          "status": "healthy",
+          "statusLabel": "健康"
+        },
+        {
+          "label": "禁写区数量",
+          "value": 3,
+          "target": "≥ 1",
+          "status": "healthy",
+          "statusLabel": "健康"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "s2",
+      "label": "S2 样本与学习对齐",
+      "status": "healthy",
+      "statusLabel": "健康",
+      "metrics": {
+        "pages": 4,
+        "rawComponents": 300,
+        "mergedComponents": 288,
+        "alignmentRate": 100,
+        "learnedChars": 240,
+        "cjkChars": 200,
+        "latinDigitChars": 28,
+        "punctuationChars": 12,
+        "variants": 560,
+        "lowQualityRatio": 1.5
+      },
+      "probes": [
+        {
+          "label": "样本页数",
+          "value": 4,
+          "target": "≥ 1",
+          "status": "healthy",
+          "statusLabel": "健康"
+        },
+        {
+          "label": "文本对齐率",
+          "value": "100%",
+          "target": "≥ 90%",
+          "status": "healthy",
+          "statusLabel": "健康"
+        },
+        {
+          "label": "低质杂点",
+          "value": "1.5%",
+          "target": "≤ 20%",
+          "status": "healthy",
+          "statusLabel": "健康"
+        },
+        {
+          "label": "全字符覆盖",
+          "value": "中 200 · 英/数 28 · 标点 12",
+          "target": "≥ 1 类",
+          "status": "healthy",
+          "statusLabel": "健康"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "s3",
+      "label": "S3 渲染与 LRU 性能",
+      "status": "healthy",
+      "statusLabel": "健康",
+      "metrics": {
+        "warpFit": 71.4,
+        "cacheEntries": 512,
+        "cacheLimit": 1024,
+        "cacheHitRate": 98.9,
+        "avgColdMs": 2.673,
+        "avgHitMs": 0.006,
+        "speedup": 445.5,
+        "ttfpMs": 0.1,
+        "settleMs": 2.1,
+        "p50FrameMs": 2.1,
+        "p95FrameMs": 2.2,
+        "lastFrameMs": 2.1
+      },
+      "probes": [
+        {
+          "label": "缓存命中率",
+          "value": "98.9%",
+          "target": "≥ 35%",
+          "status": "healthy",
+          "statusLabel": "健康"
+        },
+        {
+          "label": "冷启动单字",
+          "value": "2.673 ms",
+          "target": "≤ 2.5 ms",
+          "status": "healthy",
+          "statusLabel": "健康"
+        },
+        {
+          "label": "命中单字",
+          "value": "0.006 ms",
+          "target": "≤ 0.12 ms",
+          "status": "healthy",
+          "statusLabel": "健康"
+        },
+        {
+          "label": "TTFP",
+          "value": "0.1 ms",
+          "target": "≤ 16.7 ms",
+          "status": "healthy",
+          "statusLabel": "健康"
+        },
+        {
+          "label": "热重绘帧耗",
+          "value": "2.1 ms",
+          "target": "≤ 16.7 ms",
+          "status": "healthy",
+          "statusLabel": "健康"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "s4",
+      "label": "S4 排版与交互",
+      "status": "healthy",
+      "statusLabel": "健康",
+      "metrics": {
+        "pages": 2,
+        "glyphs": 660,
+        "composition": {
+          "cjk": 520,
+          "latin": 80,
+          "digit": 20,
+          "punctuation": 40
+        },
+        "realGlyphHitRate": 82,
+        "first10Neatness": 0.82,
+        "first10Aesthetic": 0.76,
+        "floating": 0,
+        "historyDepth": 2,
+        "pageGlyphCounts": [
+          340,
+          320
+        ]
+      },
+      "probes": [
+        {
+          "label": "真迹命中率",
+          "value": "82%",
+          "target": "≥ 1%",
+          "status": "healthy",
+          "statusLabel": "健康"
+        },
+        {
+          "label": "前 10 字整齐度",
+          "value": "0.82",
+          "target": "≥ 0.45",
+          "status": "healthy",
+          "statusLabel": "健康"
+        },
+        {
+          "label": "页数与字数",
+          "value": "2 页 / 660 字",
+          "target": "≥ 1 页",
+          "status": "healthy",
+          "statusLabel": "健康"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "s5",
+      "label": "盲水印与本地存储",
+      "status": "healthy",
+      "statusLabel": "健康",
+      "metrics": {
+        "used": "614.4 KB",
+        "quota": "5.00 MB",
+        "storageRatio": 12,
+        "loopback": "通过"
+      },
+      "probes": [
+        {
+          "label": "存储占用",
+          "value": "12%",
+          "target": "≤ 80%",
+          "status": "healthy",
+          "statusLabel": "健康"
+        },
+        {
+          "label": "盲水印回环",
+          "value": "通过",
+          "target": "= 通过",
+          "status": "healthy",
+          "statusLabel": "健康"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "s6",
+      "label": "留存档案格式",
+      "status": "healthy",
+      "statusLabel": "健康",
+      "metrics": {
+        "appVersion": "v1.15",
+        "formats": ".wbpaper:OK · .wbfont:OK · .wbproj:OK"
+      },
+      "probes": [
+        {
+          "label": "版本印记",
+          "value": "v1.15",
+          "target": "= v1.15",
+          "status": "healthy",
+          "statusLabel": "健康"
+        },
+        {
+          "label": "三类档案",
+          "value": "全部就绪",
+          "target": "全部就绪",
+          "status": "healthy",
+          "statusLabel": "健康"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "s7",
+      "label": "学习与生成质量质检仪",
+      "status": "healthy",
+      "statusLabel": "健康",
+      "metrics": {
+        "qualityScore": 96,
+        "inkConsistency": 93.2,
+        "heightConsistency": 94.6,
+        "lineCompleteness": 100,
+        "reviewLines": [],
+        "coverage": {
+          "cjk": 200,
+          "latinDigit": 28,
+          "punctuation": 12
+        },
+        "coverageScore": 100
+      },
+      "probes": [
+        {
+          "label": "真迹-生字墨量一致度",
+          "value": "93.2%",
+          "target": "≥ 88%",
+          "status": "healthy",
+          "statusLabel": "健康"
+        },
+        {
+          "label": "真迹-生字视觉字高一致度",
+          "value": "94.6%",
+          "target": "≥ 90%",
+          "status": "healthy",
+          "statusLabel": "健康"
+        },
+        {
+          "label": "分行对齐完整度",
+          "value": "100%",
+          "target": "≥ 92%",
+          "status": "healthy",
+          "statusLabel": "健康"
+        },
+        {
+          "label": "全字符集覆盖均衡度",
+          "value": "中 200 · 英/数 28 · 标点 12",
+          "target": "四类均 > 0",
+          "status": "healthy",
+          "statusLabel": "健康"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "s8",
+      "label": "矢量写字质量审计",
+      "status": "healthy",
+      "statusLabel": "健康",
+      "metrics": {
+        "overlapRate": 0,
+        "overlapArea": 0,
+        "vectorCoverage": 100,
+        "prunedFragments": 12,
+        "maxWarp": 0.055,
+        "inkCoverage": 0.22,
+        "stitchFixes": 11,
+        "stitchRate": 100,
+        "strokeOrderScore": 100,
+        "fullPageFrameMs": 2.1
+      },
+      "probes": [
+        {
+          "label": "字间重叠率",
+          "value": "0.00%",
+          "target": "= 0.00%",
+          "status": "healthy",
+          "statusLabel": "健康"
+        },
+        {
+          "label": "纯矢量渲染覆盖率",
+          "value": "100%",
+          "target": "= 100%",
+          "status": "healthy",
+          "statusLabel": "健康"
+        },
+        {
+          "label": "边缘残笔已拦截",
+          "value": "12 片",
+          "target": "≥ 0",
+          "status": "healthy",
+          "statusLabel": "健康"
+        },
+        {
+          "label": "结构变形限幅",
+          "value": "±0.055",
+          "target": "≤ ±0.060",
+          "status": "healthy",
+          "statusLabel": "健康"
+        },
+        {
+          "label": "中宫墨量占比",
+          "value": "22.0%",
+          "target": "14% – 32%",
+          "status": "healthy",
+          "statusLabel": "健康"
+        },
+        {
+          "label": "交叉断笔缝合率",
+          "value": "100% · 修复 11 次",
+          "target": "≥ 90%",
+          "status": "healthy",
+          "statusLabel": "健康"
+        },
+        {
+          "label": "笔顺合规评分",
+          "value": "100%",
+          "target": "≥ 90%",
+          "status": "healthy",
+          "statusLabel": "健康"
+        },
+        {
+          "label": "满页 250+ 字热重绘",
+          "value": "2.1 ms",
+          "target": "≤ 12 ms",
+          "status": "healthy",
+          "statusLabel": "健康"
+        }
+      ],
+      "issues": []
+    }
+  ],
+  "issues": []
+}

@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs (deployed via GitHub Actions or Releases)
+dist/
+dist-single/
+
+# Local raw handwriting datasets, private photos & model weights (NEVER commit)
+handing/
+*.heic
+*.HEIC
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+
+# Redundant legacy font formats & temporary captures
+src/assets/fonts/*.woff
+src/assets/fonts/*.ttf
+src/assets/fonts/*.otf
+export_samples/
+screenshots/
+tmp/
+output/
+
+# Python / OS / IDE
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+
+# Local publish kits, packaged archives & duplicated snapshots (keep local only)
+v39_kit/
+v129_kit/
+Clean-Source-Repo/
+WBreeze-export/
+.trae-html-share-packages/
+.screenshots/
+*.zip
+vite.config.js.timestamp-*.mjs
+vite.single.config.js.timestamp-*.mjs
+
+# Historical offline archives (superseded by docs/competition_evidence)
+docs/offline_archive/

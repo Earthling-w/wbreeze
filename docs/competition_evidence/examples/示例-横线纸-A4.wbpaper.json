@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "name": "示例-横线纸",
+  "paperType": "lined",
+  "lineSpacing": 36,
+  "marginX": 78,
+  "rotation": 0,
+  "crop": 0,
+  "enhanced": false,
+  "photoDataUrl": "",
+  "zones": [
+    {
+      "id": "auto-lined-1",
+      "label": "页眉区",
+      "x": 0,
+      "y": 0,
+      "width": 1200,
+      "height": 72,
+      "source": "auto"
+    },
+    {
+      "id": "auto-lined-2",
+      "label": "左侧装订线",
+      "x": 0,
+      "y": 0,
+      "width": 78,
+      "height": 848,
+      "source": "auto"
+    },
+    {
+      "id": "user-1",
+      "label": "自定义区",
+      "x": 216,
+      "y": 254,
+      "width": 432,
+      "height": 119,
+      "source": "manual"
+    }
+  ],
+  "appVersion": "v1.21"
+}

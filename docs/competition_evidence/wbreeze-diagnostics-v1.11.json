@@ -1,0 +1,102 @@
+{
+  "version": "v1.11",
+  "generatedAt": "2026-12-08T08:47:57.349Z",
+  "overall": "healthy",
+  "overallLabel": "健康",
+  "systems": [
+    {
+      "id": "s1",
+      "label": "S1 稿纸与禁写区",
+      "status": "healthy",
+      "statusLabel": "健康",
+      "metrics": {
+        "paperType": "lined",
+        "size": "1200 × 848",
+        "zoneCount": 2,
+        "background": "0 B",
+        "zoneIntrusion": 0
+      },
+      "issues": []
+    },
+    {
+      "id": "s2",
+      "label": "S2 样本与学习对齐",
+      "status": "healthy",
+      "statusLabel": "健康",
+      "metrics": {
+        "pages": 4,
+        "rawComponents": 141,
+        "mergedComponents": 88,
+        "alignmentRate": 100,
+        "learnedChars": 41,
+        "variants": 88,
+        "lowQualityRatio": 0
+      },
+      "issues": []
+    },
+    {
+      "id": "s3",
+      "label": "S3 渲染与 LRU 性能",
+      "status": "healthy",
+      "statusLabel": "健康",
+      "metrics": {
+        "warpFit": 3,
+        "cacheEntries": 281,
+        "cacheLimit": 1024,
+        "cacheHitRate": 85.6,
+        "avgColdMs": 4.963,
+        "avgHitMs": 0.108,
+        "speedup": 46,
+        "lastFrameMs": 4.3
+      },
+      "issues": []
+    },
+    {
+      "id": "s4",
+      "label": "S4 排版与交互",
+      "status": "healthy",
+      "statusLabel": "健康",
+      "metrics": {
+        "pages": 1,
+        "glyphs": 172,
+        "composition": {
+          "cjk": 110,
+          "latin": 39,
+          "digit": 10
+        },
+        "realGlyphHitRate": 5.2,
+        "first10Neatness": 0.708,
+        "first10Aesthetic": 0.643,
+        "floating": 0,
+        "historyDepth": 0
+      },
+      "issues": []
+    },
+    {
+      "id": "s5",
+      "label": "盲水印与本地存储",
+      "status": "healthy",
+      "statusLabel": "健康",
+      "metrics": {
+        "used": "96.4 KB",
+        "quota": "5.00 MB",
+        "storageRatio": 1.9,
+        "loopback": "通过"
+      },
+      "issues": []
+    },
+    {
+      "id": "s6",
+      "label": "留存档案格式",
+      "status": "healthy",
+      "statusLabel": "健康",
+      "metrics": {
+        "appVersion": "v1.11",
+        "formats": ".wbpaper:OK · .hwfont:OK · .wbproj:OK"
+      },
+      "issues": []
+    }
+  ],
+  "issues": [],
+  "checkedAt": "2026-12-08T08:48:02.335Z"
+}

@@ -1,0 +1,112 @@
+{
+  "nav": {
+    "navMissing": [],
+    "controlMissing": [],
+    "host": "localhost:4173",
+    "pages": 1
+  },
+  "stress": {
+    "chars": 3000,
+    "warmMs": 909,
+    "heapBeforeMB": 10.36,
+    "heapAfterMB": 8.33,
+    "pages": 11,
+    "glyphs": 2629,
+    "empty": false,
+    "emptyGlyphs": 0,
+    "cache": {
+      "entries": 144,
+      "limit": 1024,
+      "personalEntries": 145,
+      "personalBytes": 4187052,
+      "hits": 78,
+      "misses": 166,
+      "hitRate": 32,
+      "avgHitMs": 0.004,
+      "avgColdMs": 0.131,
+      "avgRealColdMs": 0,
+      "directCount": 167,
+      "lastMs": 0.1
+    }
+  },
+  "watermark": {
+    "payload": "WBREEZE-LOCAL-V1|OFFLINE|2026-12-20T14:40:36.862Z|END",
+    "found": true,
+    "marker": "WBREEZE-LOCAL-V1",
+    "agreement": 1
+  },
+  "hwfont": {
+    "ok": true,
+    "version": "1.0.0",
+    "appVersion": "v1.21",
+    "hasFineTipScale": false,
+    "keys": [
+      "format",
+      "version",
+      "appVersion",
+      "exportedAt",
+      "watermark",
+      "genes",
+      "tier",
+      "granularity",
+      "wordbank",
+      "quota",
+      "brushParams",
+      "humanParams",
+      "sampleSummary"
+    ]
+  },
+  "viewports": [
+    {
+      "size": [
+        1280,
+        676
+      ],
+      "width": 1280,
+      "scrollWidth": 1280,
+      "overflow": false,
+      "canvasVisible": true,
+      "panelVisible": true
+    },
+    {
+      "size": [
+        1440,
+        900
+      ],
+      "width": 1440,
+      "scrollWidth": 1440,
+      "overflow": false,
+      "canvasVisible": true,
+      "panelVisible": true
+    },
+    {
+      "size": [
+        1920,
+        1080
+      ],
+      "width": 1920,
+      "scrollWidth": 1920,
+      "overflow": false,
+      "canvasVisible": true,
+      "panelVisible": true
+    }
+  ],
+  "consoleErrors": [],
+  "pageErrors": [],
+  "externalRequests": [],
+  "offline": {
+    "protocol": "file:",
+    "fonts": [
+      {
+        "family": "WBreeze-W4-Personal",
+        "status": "loaded"
+      }
+    ],
+    "personalReady": true,
+    "inkPixels": 655,
+    "glyphs": 25,
+    "consoleErrors": [],
+    "pageErrors": [],
+    "externalRequests": []
+  }
+}

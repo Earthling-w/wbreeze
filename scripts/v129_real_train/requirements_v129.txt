@@ -1,0 +1,9 @@
+# WBreeze v1.29 全页逐字识别 + FontDiffuser LoRA 微调依赖
+# 说明：PyTorch CUDA (2.5.1+cu121) 与 FontDiffuser 权重已在 S4.7 装好，无需重装
+rapidocr-onnxruntime>=1.4.0
+opencv-python>=4.9.0
+pillow>=10.0.0
+numpy>=1.26.0
+scipy>=1.11.0
+fonttools>=4.50.0
+brotli>=1.1.0

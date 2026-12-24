@@ -679,4 +679,5 @@
   - `npm run build:single`：**1,414.4 KB（1.39 MB）≤ 1.6 MB**，主字库 **518 KB ≤ 600 KB**，变体库 156 KB
   - 构建产物已自动同步至 `docs/competition_evidence/写清风-WBreeze-v3.9-离线体验版.html`
 - Step 4 推送：`git init -b main`，首提交 `3769cbe`（279 文件 / 41.7 MB，零原图、零权重、零历史归档）推送至 `https://github.com/Earthling-w/wbreeze`（Public）
-- Step 5 部署：首轮 Actions 在第 7 步 `Setup Pages` 失败（Pages 未启用）；用户于仓库 Settings → Pages 将 Source 设为 GitHub Actions 后，推送本次发布记录提交触发重跑
+- Step 5 部署：首轮 Actions 在第 7 步 `Setup Pages` 失败（Pages 未启用）；用户于仓库 Settings → Pages 将 Source 设为 GitHub Actions 后，推送 `658d965` 触发重跑，Workflow **success**；`https://earthling-w.github.io/wbreeze/` 返回 HTTP 200，标题「写清风 · WBreeze」，JS/CSS/双 WOFF2 子资源全部 200
+- Step 6 Release：创建 `v3.9.0`，上传离线体验版 HTML 资产 `WBreeze-v3.9-offline-experience.html`（1,448,373 B；GitHub 资产名不支持非 ASCII，内容与 `dist-single/写清风-WBreeze-v3.9-离线体验版.html` 完全一致），下载链接 HTTP 200
